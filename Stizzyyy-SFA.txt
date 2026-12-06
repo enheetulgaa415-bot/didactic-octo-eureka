@@ -2,9 +2,7 @@
 -- [Detection]: Plain/Unknown
 -- [Time]: 2026-12-05 23:52:28
 
---[[ Made by Stizzyyy · https://rscripts.net/@Stizzyyy
-     My scripts are ALWAYS free and keyless.
-     If you find my features or code behind a key system, it's a stolen re-upload, not mine. ]]
+--[[ Made by Iminthekinggg ]]
 local CHANGELOG = { -- newest first; add a line for every change, it shows in the menu under Extras > Changelog
 	{"2026-12-04", "Added this changelog."},
 }
